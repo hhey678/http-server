@@ -1,0 +1,57 @@
+[2026-03-07 14:49:42] [INFO] [128424367916864] [socket_util.cpp:31] Create listen fd success, port: 8080
+[2026-03-07 14:49:42] [INFO] [128424367916864] [thread_pool.cpp:20] Thread pool init success, init size: 8, max size: 20
+[2026-03-07 14:49:42] [INFO] [128424367916864] [server.cpp:76] HttpServer start, port: 8080, thread_pool_size: 8
+[2026-03-07 14:49:47] [INFO] [128424360277696] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 8, total: 8
+[2026-03-07 14:49:47] [INFO] [128424326706880] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 7, total: 7
+[2026-03-07 14:49:47] [INFO] [128424343492288] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 6, total: 6
+[2026-03-07 14:49:47] [INFO] [128424318314176] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 5, total: 5
+[2026-03-07 14:49:51] [INFO] [128424309921472] [http_handler.cpp:62] Send file success: /home/dell/cpp-http-server/www/index.html, size: 426
+[2026-03-07 14:54:18] [INFO] [128278716114752] [socket_util.cpp:31] Create listen fd success, port: 8080
+[2026-03-07 14:54:18] [INFO] [128278716114752] [thread_pool.cpp:20] Thread pool init success, init size: 8, max size: 20
+[2026-03-07 14:54:18] [INFO] [128278716114752] [server.cpp:76] HttpServer start, port: 8080, thread_pool_size: 8
+[2026-03-07 14:54:23] [INFO] [128278713071296] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 8, total: 8
+[2026-03-07 14:54:23] [INFO] [128278704678592] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 7, total: 7
+[2026-03-07 14:54:23] [INFO] [128278696285888] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 6, total: 6
+[2026-03-07 14:54:23] [INFO] [128278687893184] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 5, total: 5
+[2026-03-07 15:04:32] [INFO] [133687525353280] [socket_util.cpp:31] Create listen fd success, port: 8080
+[2026-03-07 15:04:32] [INFO] [133687525353280] [thread_pool.cpp:20] Thread pool init success, init size: 8, max size: 20
+[2026-03-07 15:04:32] [INFO] [133687525353280] [server.cpp:76] HttpServer start, port: 8080, thread_pool_size: 8
+[2026-03-07 15:04:37] [INFO] [133687517640384] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 8, total: 8
+[2026-03-07 15:04:37] [INFO] [133687509247680] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 7, total: 7
+[2026-03-07 15:04:37] [INFO] [133687500854976] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 6, total: 6
+[2026-03-07 15:04:37] [INFO] [133687484069568] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 5, total: 5
+[2026-03-07 15:04:46] [INFO] [133687525353280] [server.cpp:299] Received signal 15, shutting down server...
+[2026-03-07 15:04:46] [INFO] [133687525353280] [server.cpp:309] Server shutdown complete
+[2026-03-07 15:04:46] [INFO] [133687525353280] [thread_pool.cpp:35] Thread pool destroy success, total threads: 4
+[2026-03-07 15:05:00] [INFO] [138460013938496] [socket_util.cpp:31] Create listen fd success, port: 8080
+[2026-03-07 15:05:00] [INFO] [138460013938496] [thread_pool.cpp:20] Thread pool init success, init size: 8, max size: 20
+[2026-03-07 15:05:00] [INFO] [138460013938496] [server.cpp:76] HttpServer start, port: 8080, thread_pool_size: 8
+[2026-03-07 15:05:05] [INFO] [138460006446784] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 8, total: 8
+[2026-03-07 15:05:05] [INFO] [138459964483264] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 7, total: 7
+[2026-03-07 15:05:05] [INFO] [138459989661376] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 6, total: 6
+[2026-03-07 15:05:05] [INFO] [138459956090560] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 5, total: 5
+[2026-03-07 15:05:19] [INFO] [138460013938496] [server.cpp:299] Received signal 2, shutting down server...
+[2026-03-07 15:05:19] [INFO] [138460013938496] [server.cpp:309] Server shutdown complete
+[2026-03-07 15:05:19] [INFO] [138460013938496] [thread_pool.cpp:35] Thread pool destroy success, total threads: 4
+[2026-03-07 15:11:18] [INFO] [123641663547200] [socket_util.cpp:31] Create listen fd success, port: 8080
+[2026-03-07 15:11:18] [INFO] [123641663547200] [thread_pool.cpp:20] Thread pool init success, init size: 8, max size: 20
+[2026-03-07 15:11:18] [INFO] [123641663547200] [server.cpp:76] HttpServer start, port: 8080, thread_pool_size: 8
+[2026-03-07 15:11:23] [INFO] [123641647851200] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 8, total: 8
+[2026-03-07 15:11:23] [INFO] [123641597494976] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 7, total: 7
+[2026-03-07 15:11:23] [INFO] [123641631065792] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 6, total: 6
+[2026-03-07 15:11:23] [INFO] [123641622673088] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 5, total: 5
+[2026-03-07 15:11:26] [INFO] [123641639458496] [http_handler.cpp:144] Health check requested
+[2026-03-07 15:11:34] [INFO] [123641639458496] [http_handler.cpp:144] Health check requested
+[2026-03-07 15:16:46] [INFO] [137142444259136] [socket_util.cpp:31] Create listen fd success, port: 8080
+[2026-03-07 15:16:46] [INFO] [137142444259136] [thread_pool.cpp:20] Thread pool init success, init size: 8, max size: 20
+[2026-03-07 15:16:46] [INFO] [137142444259136] [server.cpp:76] HttpServer start, port: 8080, thread_pool_size: 8
+[2026-03-07 15:16:51] [INFO] [137142428755648] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 8, total: 8
+[2026-03-07 15:16:51] [INFO] [137142403577536] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 7, total: 7
+[2026-03-07 15:16:51] [INFO] [137142420362944] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 6, total: 6
+[2026-03-07 15:16:51] [INFO] [137142411970240] [thread_pool.cpp:61] Thread idle timeout, exit thread, current idle: 5, total: 5
+[2026-03-07 15:16:55] [INFO] [137142437148352] [http_handler.cpp:67] Send file success: /home/dell/cpp-http-server/www/index.html, size: 426
+[2026-03-07 15:16:55] [INFO] [137142437148352] [server.cpp:276] Request: GET / HTTP/1.1 from 127.0.0.1:43702 | Response: 200 | Size: 532 bytes | Time: 0.16 ms
+[2026-03-07 15:16:55] [INFO] [137142386792128] [http_handler.cpp:144] Health check requested
+[2026-03-07 15:16:55] [INFO] [137142386792128] [server.cpp:276] Request: GET /health HTTP/1.1 from 127.0.0.1:43706 | Response: 200 | Size: 418 bytes | Time: 0.12 ms
+[2026-03-07 15:16:55] [INFO] [137142395184832] [http_handler.cpp:116] Handle POST request success, params count: 1
+[2026-03-07 15:16:55] [INFO] [137142395184832] [server.cpp:276] Request: POST /post HTTP/1.1 from 127.0.0.1:43712 | Response: 200 | Size: 417 bytes | Time: 0.37 ms

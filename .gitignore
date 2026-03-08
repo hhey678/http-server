@@ -1,0 +1,9 @@
+# CMake相关
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+build/
+bin/
+lib/
